@@ -4,11 +4,15 @@ Logos and token icons for exchanges, wallets, listing sites and media.
 
 | File | Use |
 | --- | --- |
-| `logo/asia-logo.svg` | Full logo, vector |
-| `logo/asia-logo-dark.svg` | Full logo for dark backgrounds |
-| `icon/asia-256.png` | Token icon, 256 × 256, transparent background |
-| `icon/asia-512.png` | Token icon, 512 × 512, transparent background |
-| `icon/asia.svg` | Token icon, vector |
+| [`icon/asia-256.png`](icon/asia-256.png) | Token icon, 256 × 256, transparent background (wallets, Trust Wallet, token lists) |
+| [`icon/asia-512.png`](icon/asia-512.png) | Token icon, 512 × 512 |
+| [`icon/asia-200.png`](icon/asia-200.png) | Token icon, 200 × 200 (CoinMarketCap, CoinGecko) |
+| `icon/asia-128.png`, `asia-64.png`, `asia-32.png` | Small sizes for favicons and lists |
+| [`logo/asia-logo-700.png`](logo/asia-logo-700.png) | Original logo, 700 × 700, with padding |
+
+<p align="center"><img src="icon/asia-256.png" width="128" alt="ASIA token icon"></p>
+
+All files have a transparent background. The continent in the icon is a cut-out, so it shows whatever is behind it: on a white page it looks white.
 
 ## Token details for listings
 
@@ -24,7 +28,6 @@ Logos and token icons for exchanges, wallets, listing sites and media.
 ## Usage
 
 - Don't stretch, recolour or add effects to the logo.
-- Leave clear space around the logo of at least the height of the "A".
-- Use the dark version on dark backgrounds.
+- Leave clear space around the icon of at least a quarter of its width.
 
 The ASIA name and logo may be used to refer to ASIA, for example on exchanges, in wallets and in articles. They may not be used in a way that suggests endorsement by the ASIA team without permission.
